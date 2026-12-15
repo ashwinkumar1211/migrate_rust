@@ -1,0 +1,17 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Migrate Java to Rust",
+      "type": "shell",
+      "command": "java-rust-migrate --json",
+      "problemMatcher": []
+    },
+    {
+      "label": "Run tests",
+      "type": "shell",
+      "command": "python -m pytest -q",
+      "problemMatcher": "$pytest"
+    }
+  ]
+}
